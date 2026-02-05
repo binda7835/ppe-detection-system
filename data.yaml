@@ -1,0 +1,14 @@
+path: F:\AI\5. PPE
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 6
+names: ['Head Cover', '', 'Gloves', '', 'Shoe Cover', 'Labcoat']
+
+roboflow:
+  workspace: muhafizai
+  project: pharma-wkz6z-un29t
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/muhafizai/pharma-wkz6z-un29t/dataset/1

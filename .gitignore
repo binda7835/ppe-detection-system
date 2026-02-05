@@ -1,0 +1,121 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv
+.virtualenv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# Model Files (use Git LFS instead)
+*.pt
+!yolo11n.pt
+!yolo11s.pt
+!yolo11m.pt
+models/
+*.onnx
+*.torchscript
+*.engine
+
+# Datasets
+datasets/
+data/
+Hard-Hats-*/
+*.zip
+sample_data/
+
+# Detection Results
+detection_results/
+detection_history/
+temp_uploads/
+temp/
+
+# Training Outputs
+runs/
+train/
+valid/
+test/
+logs/
+wandb/
+
+# Environment Variables
+.env
+.env.local
+*.key
+*api_key*
+*API_KEY*
+config_private.py
+secrets.py
+
+# OS Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Temporary Files
+*.tmp
+*.temp
+*.log
+*.bak
+*.swp
+*~
+
+# Large Files
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Streamlit
+.streamlit/secrets.toml
+.streamlit/config.toml
+
+# pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Distribution
+dist/
+build/
+*.spec

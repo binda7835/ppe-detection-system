@@ -1,0 +1,23 @@
+version: '3.8'
+
+services:
+  ppe-detection:
+    build: .
+    container_name: ppe-detection-system
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./models:/app/models
+      - ./detection_history:/app/detection_history
+      - ./detection_results:/app/detection_results
+      - ./logs:/app/logs
+    environment:
+      - ROBOFLOW_API_KEY=${ROBOFLOW_API_KEY:-}
+      - PYTHONUNBUFFERED=1
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8501/_stcore/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s

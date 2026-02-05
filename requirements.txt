@@ -1,0 +1,32 @@
+# Indus AI - PPE Detection System Requirements
+
+# Core ML Libraries
+ultralytics>=8.1.0
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Roboflow Integration
+roboflow>=1.1.0
+
+# Streamlit & UI
+streamlit>=1.30.0
+streamlit-webrtc>=0.47.0
+
+# Computer Vision
+opencv-python>=4.8.0
+opencv-python-headless>=4.8.0
+Pillow>=10.0.0
+
+# Data Processing
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Configuration & Security
+python-dotenv>=1.0.0
+pyyaml>=6.0
+
+# Utilities
+tqdm>=4.65.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+plotly>=5.14.0

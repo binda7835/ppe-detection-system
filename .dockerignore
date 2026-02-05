@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environment
+venv/
+.venv/
+ENV/
+env/
+
+# Git
+.git/
+.gitignore
+.gitattributes
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Documentation
+*.md
+!README.md
+
+# Datasets and large files
+datasets/
+Hard-Hats-*/
+*.zip
+
+# Detection results
+detection_history/
+detection_results/
+temp_uploads/
+logs/
+
+# Models (except base)
+*.pt
+!yolo11n.pt
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+Dockerfile
+docker-compose.yml
+.dockerignore
